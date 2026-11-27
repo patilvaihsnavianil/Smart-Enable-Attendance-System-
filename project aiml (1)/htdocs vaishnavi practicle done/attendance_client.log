@@ -1,0 +1,890 @@
+2026-03-13 08:46:17,132 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 08:46:18,189 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 08:46:18,190 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_q9g8_p98
+2026-03-13 08:46:18,190 [INFO] ============================================================
+2026-03-13 08:46:18,191 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 08:46:18,191 [INFO]   Room: R101 | Camera: 0
+2026-03-13 08:46:18,191 [INFO]   Server: http://localhost
+2026-03-13 08:46:18,194 [INFO] ============================================================
+2026-03-13 08:46:18,194 [INFO] Authenticating with server...
+2026-03-13 08:46:18,250 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 08:46:18,251 [INFO] Opening camera 0...
+2026-03-13 08:46:20,054 [INFO]   Camera opened ✓
+2026-03-13 08:46:20,054 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 08:49:49,618 [INFO] Force refreshing session...
+2026-03-13 08:49:49,668 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 08:49:49,668 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 08:49:49,669 [INFO]              Time:  08:49:41 → 09:49:41
+2026-03-13 08:49:49,669 [INFO]              Students: 15 total, 15 pending
+2026-03-13 08:49:49,670 [WARNING]   [skip] Anjali Gupta — no encoding available (enroll face first!)
+2026-03-13 08:49:49,670 [WARNING]   [skip] Arjun Nair — no encoding available (enroll face first!)
+2026-03-13 08:49:49,671 [WARNING]   [skip] Deepika Menon — no encoding available (enroll face first!)
+2026-03-13 08:49:49,671 [WARNING]   [skip] Karthik Iyer — no encoding available (enroll face first!)
+2026-03-13 08:49:49,671 [WARNING]   [skip] Kavita Rao — no encoding available (enroll face first!)
+2026-03-13 08:49:49,671 [WARNING]   [skip] Meera Joshi — no encoding available (enroll face first!)
+2026-03-13 08:49:49,671 [WARNING]   [skip] Nikhil Kapoor — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Pooja Desai — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Priya Sharma — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Rahul Verma — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Raj Kumar — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Sanjay Agarwal — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Sneha Singh — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [WARNING]   [skip] Vikram Reddy — no encoding available (enroll face first!)
+2026-03-13 08:49:49,672 [INFO]   Loaded: 1 encodings | Skipped: 14
+2026-03-13 08:55:30,102 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 08:55:31,143 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 08:55:31,144 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_sobchl7t
+2026-03-13 08:55:31,144 [INFO] ============================================================
+2026-03-13 08:55:31,144 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 08:55:31,144 [INFO]   Room: R101 | Camera: 0
+2026-03-13 08:55:31,144 [INFO]   Server: http://localhost
+2026-03-13 08:55:31,144 [INFO] ============================================================
+2026-03-13 08:55:31,145 [INFO] Authenticating with server...
+2026-03-13 08:55:31,191 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 08:55:31,191 [INFO] Opening camera 0...
+2026-03-13 08:55:32,815 [INFO]   Camera opened ✓
+2026-03-13 08:55:32,816 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 08:55:32,843 [WARNING] Session poll failed: {'success': False, 'message': 'Invalid API key', 'errors': None}
+2026-03-13 08:56:02,848 [WARNING] Session poll failed: {'success': False, 'message': 'Invalid API key', 'errors': None}
+2026-03-13 08:56:24,443 [INFO] Quitting...
+2026-03-13 08:56:24,829 [INFO] Attendance client stopped.
+2026-03-13 08:56:49,435 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 08:56:50,449 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 08:56:50,451 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_2ehrddaw
+2026-03-13 08:56:50,451 [INFO] ============================================================
+2026-03-13 08:56:50,451 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 08:56:50,451 [INFO]   Room: R101 | Camera: 0
+2026-03-13 08:56:50,451 [INFO]   Server: http://localhost
+2026-03-13 08:56:50,452 [INFO] ============================================================
+2026-03-13 08:56:50,452 [INFO] Authenticating with server...
+2026-03-13 08:56:50,496 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 08:56:50,496 [INFO] Opening camera 0...
+2026-03-13 08:56:51,937 [INFO]   Camera opened ✓
+2026-03-13 08:56:51,937 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 08:56:51,971 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 08:56:51,971 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 08:56:51,972 [INFO]              Time:  08:49:41 → 09:49:41
+2026-03-13 08:56:51,972 [INFO]              Students: 15 total, 15 pending
+2026-03-13 08:56:51,973 [WARNING]   [skip] Anjali Gupta — no encoding available (enroll face first!)
+2026-03-13 08:56:51,973 [WARNING]   [skip] Arjun Nair — no encoding available (enroll face first!)
+2026-03-13 08:56:51,973 [WARNING]   [skip] Deepika Menon — no encoding available (enroll face first!)
+2026-03-13 08:56:51,974 [WARNING]   [skip] Karthik Iyer — no encoding available (enroll face first!)
+2026-03-13 08:56:51,974 [WARNING]   [skip] Kavita Rao — no encoding available (enroll face first!)
+2026-03-13 08:56:51,974 [WARNING]   [skip] Meera Joshi — no encoding available (enroll face first!)
+2026-03-13 08:56:51,974 [WARNING]   [skip] Nikhil Kapoor — no encoding available (enroll face first!)
+2026-03-13 08:56:51,975 [WARNING]   [skip] Pooja Desai — no encoding available (enroll face first!)
+2026-03-13 08:56:51,975 [WARNING]   [skip] Priya Sharma — no encoding available (enroll face first!)
+2026-03-13 08:56:51,975 [WARNING]   [skip] Rahul Verma — no encoding available (enroll face first!)
+2026-03-13 08:56:51,975 [WARNING]   [skip] Raj Kumar — no encoding available (enroll face first!)
+2026-03-13 08:56:51,975 [WARNING]   [skip] Sanjay Agarwal — no encoding available (enroll face first!)
+2026-03-13 08:56:51,976 [WARNING]   [skip] Sneha Singh — no encoding available (enroll face first!)
+2026-03-13 08:56:51,976 [WARNING]   [skip] Vikram Reddy — no encoding available (enroll face first!)
+2026-03-13 08:56:51,976 [INFO]   Loaded: 1 encodings | Skipped: 14
+2026-03-13 08:56:59,612 [INFO] Quitting...
+2026-03-13 08:56:59,988 [INFO] Attendance client stopped.
+2026-03-13 08:58:07,590 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 08:58:08,622 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 08:58:08,623 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_a7xvt5_8
+2026-03-13 08:58:08,623 [INFO] ============================================================
+2026-03-13 08:58:08,623 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 08:58:08,624 [INFO]   Room: R101 | Camera: 0
+2026-03-13 08:58:08,624 [INFO]   Server: http://localhost
+2026-03-13 08:58:08,624 [INFO] ============================================================
+2026-03-13 08:58:08,624 [INFO] Authenticating with server...
+2026-03-13 08:58:08,644 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 08:58:08,645 [INFO] Opening camera 0...
+2026-03-13 08:58:10,239 [INFO]   Camera opened ✓
+2026-03-13 08:58:10,240 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 08:58:10,256 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 08:58:10,256 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 08:58:10,256 [INFO]              Time:  08:49:41 → 09:49:41
+2026-03-13 08:58:10,256 [INFO]              Students: 15 total, 15 pending
+2026-03-13 08:58:10,257 [WARNING]   [skip] Anjali Gupta — no encoding available (enroll face first!)
+2026-03-13 08:58:10,257 [WARNING]   [skip] Arjun Nair — no encoding available (enroll face first!)
+2026-03-13 08:58:10,258 [WARNING]   [skip] Deepika Menon — no encoding available (enroll face first!)
+2026-03-13 08:58:10,258 [WARNING]   [skip] Karthik Iyer — no encoding available (enroll face first!)
+2026-03-13 08:58:10,258 [WARNING]   [skip] Kavita Rao — no encoding available (enroll face first!)
+2026-03-13 08:58:10,259 [WARNING]   [skip] Meera Joshi — no encoding available (enroll face first!)
+2026-03-13 08:58:10,259 [WARNING]   [skip] Nikhil Kapoor — no encoding available (enroll face first!)
+2026-03-13 08:58:10,259 [WARNING]   [skip] Pooja Desai — no encoding available (enroll face first!)
+2026-03-13 08:58:10,260 [WARNING]   [skip] Priya Sharma — no encoding available (enroll face first!)
+2026-03-13 08:58:10,260 [WARNING]   [skip] Rahul Verma — no encoding available (enroll face first!)
+2026-03-13 08:58:10,260 [WARNING]   [skip] Raj Kumar — no encoding available (enroll face first!)
+2026-03-13 08:58:10,261 [WARNING]   [skip] Sanjay Agarwal — no encoding available (enroll face first!)
+2026-03-13 08:58:10,261 [WARNING]   [skip] Sneha Singh — no encoding available (enroll face first!)
+2026-03-13 08:58:10,261 [WARNING]   [skip] Vikram Reddy — no encoding available (enroll face first!)
+2026-03-13 08:58:10,262 [INFO]   Loaded: 1 encodings | Skipped: 14
+2026-03-13 08:58:45,267 [INFO] Quitting...
+2026-03-13 08:58:45,657 [INFO] Attendance client stopped.
+2026-03-13 08:59:30,479 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 08:59:31,497 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 08:59:31,498 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_r4lj79sn
+2026-03-13 08:59:31,498 [INFO] ============================================================
+2026-03-13 08:59:31,498 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 08:59:31,499 [INFO]   Room: R101 | Camera: 0
+2026-03-13 08:59:31,499 [INFO]   Server: http://localhost
+2026-03-13 08:59:31,500 [INFO] ============================================================
+2026-03-13 08:59:31,500 [INFO] Authenticating with server...
+2026-03-13 08:59:31,520 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 08:59:31,520 [INFO] Opening camera 0...
+2026-03-13 08:59:32,976 [INFO]   Camera opened ✓
+2026-03-13 08:59:32,976 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 08:59:32,991 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 08:59:32,991 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 08:59:32,991 [INFO]              Time:  08:49:41 → 09:49:41
+2026-03-13 08:59:32,992 [INFO]              Students: 15 total, 15 pending
+2026-03-13 08:59:32,993 [WARNING]   [skip] Anjali Gupta — no encoding available (enroll face first!)
+2026-03-13 08:59:32,993 [WARNING]   [skip] Arjun Nair — no encoding available (enroll face first!)
+2026-03-13 08:59:32,993 [WARNING]   [skip] Deepika Menon — no encoding available (enroll face first!)
+2026-03-13 08:59:32,993 [WARNING]   [skip] Karthik Iyer — no encoding available (enroll face first!)
+2026-03-13 08:59:32,993 [WARNING]   [skip] Kavita Rao — no encoding available (enroll face first!)
+2026-03-13 08:59:32,994 [WARNING]   [skip] Meera Joshi — no encoding available (enroll face first!)
+2026-03-13 08:59:32,994 [WARNING]   [skip] Nikhil Kapoor — no encoding available (enroll face first!)
+2026-03-13 08:59:32,994 [WARNING]   [skip] Pooja Desai — no encoding available (enroll face first!)
+2026-03-13 08:59:32,994 [WARNING]   [skip] Priya Sharma — no encoding available (enroll face first!)
+2026-03-13 08:59:32,994 [WARNING]   [skip] Rahul Verma — no encoding available (enroll face first!)
+2026-03-13 08:59:32,995 [WARNING]   [skip] Raj Kumar — no encoding available (enroll face first!)
+2026-03-13 08:59:32,995 [WARNING]   [skip] Sanjay Agarwal — no encoding available (enroll face first!)
+2026-03-13 08:59:32,995 [WARNING]   [skip] Sneha Singh — no encoding available (enroll face first!)
+2026-03-13 08:59:32,995 [WARNING]   [skip] Vikram Reddy — no encoding available (enroll face first!)
+2026-03-13 08:59:32,996 [INFO]   Loaded: 1 encodings | Skipped: 14
+2026-03-13 09:00:42,523 [INFO]   → Marking Amit Patel (61.1% confidence)...
+2026-03-13 09:00:42,594 [INFO]   ✓ Amit Patel marked LATE
+2026-03-13 09:02:42,757 [INFO] Quitting...
+2026-03-13 09:02:43,149 [INFO] Attendance client stopped.
+2026-03-13 09:43:56,041 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 09:43:57,945 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 09:43:57,947 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_hjw8t1sv
+2026-03-13 09:43:57,948 [INFO] ============================================================
+2026-03-13 09:43:57,948 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 09:43:57,948 [INFO]   Room: R101 | Camera: 0
+2026-03-13 09:43:57,948 [INFO]   Server: http://localhost
+2026-03-13 09:43:57,949 [INFO] ============================================================
+2026-03-13 09:43:57,949 [INFO] Authenticating with server...
+2026-03-13 09:43:57,998 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 09:43:57,998 [INFO] Opening camera 0...
+2026-03-13 09:44:00,514 [INFO]   Camera opened ✓
+2026-03-13 09:44:00,515 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 09:44:00,542 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 09:44:00,542 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 09:44:00,543 [INFO]              Time:  09:16:14 → 11:16:14
+2026-03-13 09:44:00,544 [INFO]              Students: 5 total, 4 pending
+2026-03-13 09:44:00,545 [WARNING]   [skip] Sharduli Kadam — no encoding available (enroll face first!)
+2026-03-13 09:44:00,546 [WARNING]   [skip] Shrutika Patil — no encoding available (enroll face first!)
+2026-03-13 09:44:00,548 [WARNING]   [skip] Vaishnavi Patil — no encoding available (enroll face first!)
+2026-03-13 09:44:00,549 [INFO]   Loaded: 1 encodings | Skipped: 3
+2026-03-13 09:45:30,571 [INFO] Quitting...
+2026-03-13 09:45:31,042 [INFO] Attendance client stopped.
+2026-03-13 09:47:01,458 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 09:47:03,448 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 09:47:03,450 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_p_tsnnip
+2026-03-13 09:47:03,451 [INFO] ============================================================
+2026-03-13 09:47:03,452 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 09:47:03,452 [INFO]   Room: R101 | Camera: 0
+2026-03-13 09:47:03,453 [INFO]   Server: http://localhost
+2026-03-13 09:47:03,454 [INFO] ============================================================
+2026-03-13 09:47:03,455 [INFO] Authenticating with server...
+2026-03-13 09:47:03,497 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 09:47:03,498 [INFO] Opening camera 0...
+2026-03-13 09:47:05,978 [INFO]   Camera opened ✓
+2026-03-13 09:47:05,979 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 09:47:06,008 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 09:47:06,008 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 09:47:06,009 [INFO]              Time:  09:16:14 → 11:16:14
+2026-03-13 09:47:06,009 [INFO]              Students: 5 total, 4 pending
+2026-03-13 09:47:06,010 [WARNING]   [skip] Sharduli Kadam — no encoding available (enroll face first!)
+2026-03-13 09:47:06,011 [WARNING]   [skip] Shrutika Patil — no encoding available (enroll face first!)
+2026-03-13 09:47:06,014 [WARNING]   [skip] Vaishnavi Patil — no encoding available (enroll face first!)
+2026-03-13 09:47:06,015 [INFO]   Loaded: 1 encodings | Skipped: 3
+2026-03-13 09:47:46,568 [INFO] Quitting...
+2026-03-13 09:47:46,976 [INFO] Attendance client stopped.
+2026-03-13 09:48:56,761 [WARNING] From C:\Users\Pratik\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-03-13 09:48:58,598 [INFO] Face recognition backend: DeepFace (VGG-Face)
+2026-03-13 09:48:58,600 [INFO] Temp encoding dir: C:\Users\Pratik\AppData\Local\Temp\attendance_encs_o8m2peny
+2026-03-13 09:48:58,600 [INFO] ============================================================
+2026-03-13 09:48:58,600 [INFO]   Smart Attendance System — Camera Client
+2026-03-13 09:48:58,601 [INFO]   Room: R101 | Camera: 0
+2026-03-13 09:48:58,601 [INFO]   Server: http://localhost
+2026-03-13 09:48:58,601 [INFO] ============================================================
+2026-03-13 09:48:58,602 [INFO] Authenticating with server...
+2026-03-13 09:48:58,651 [WARNING]   Auth response: Invalid API key or MAC address
+2026-03-13 09:48:58,651 [INFO] Opening camera 0...
+2026-03-13 09:49:01,049 [INFO]   Camera opened ✓
+2026-03-13 09:49:01,049 [INFO]   Press Q to quit | Press R to reload session
+2026-03-13 09:49:01,090 [INFO] [NEW SESSION] CS501 - Data Structures
+2026-03-13 09:49:01,091 [INFO]              Class: CS-A | Teacher: John Smith
+2026-03-13 09:49:01,092 [INFO]              Time:  09:16:14 → 11:16:14
+2026-03-13 09:49:01,092 [INFO]              Students: 5 total, 4 pending
+2026-03-13 09:49:01,093 [WARNING]   [skip] Sharduli Kadam — no encoding available (enroll face first!)
+2026-03-13 09:49:01,094 [WARNING]   [skip] Shrutika Patil — no encoding available (enroll face first!)
+2026-03-13 09:49:01,097 [INFO]   Loaded: 2 encodings | Skipped: 2
+2026-03-13 09:50:32,628 [INFO]   → Marking Vaishnavi Patil (62.0% confidence)...
+2026-03-13 09:50:32,665 [INFO]   ✓ Vaishnavi Patil marked LATE
+2026-03-13 09:51:11,373 [INFO] Quitting...
+2026-03-13 09:51:11,814 [INFO] Attendance client stopped.
+2026-04-20 01:24:20,324 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:24:20,327 [INFO] ============================================================
+2026-04-20 01:24:20,327 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:24:20,328 [INFO]   Room: R101  Camera: 0
+2026-04-20 01:24:20,328 [INFO]   Server: http://localhost
+2026-04-20 01:24:20,328 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:24:20,328 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:24:20,328 [INFO] ============================================================
+2026-04-20 01:24:20,328 [INFO] Authenticating with server…
+2026-04-20 01:24:24,443 [WARNING]   Auth: connection_error
+2026-04-20 01:24:24,444 [WARNING]   Check: API key correct? MAC registered in admin panel?
+2026-04-20 01:24:24,799 [INFO] USB camera 0 opened ✓ (640x480)
+2026-04-20 01:25:31,336 [INFO] Client stopped.
+2026-04-20 01:27:19,956 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:27:19,959 [INFO] ============================================================
+2026-04-20 01:27:19,959 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:27:19,959 [INFO]   Room: R101  Camera: 0
+2026-04-20 01:27:19,959 [INFO]   Server: http://localhost
+2026-04-20 01:27:19,959 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:27:19,959 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:27:19,960 [INFO] ============================================================
+2026-04-20 01:27:19,960 [INFO] Authenticating with server…
+2026-04-20 01:27:24,035 [WARNING]   Auth: connection_error
+2026-04-20 01:27:24,035 [WARNING]   Check: API key correct? MAC registered in admin panel?
+2026-04-20 01:27:24,368 [INFO] USB camera 0 opened ✓ (640x480)
+2026-04-20 01:30:18,896 [INFO] Force refresh session…
+2026-04-20 01:30:25,739 [INFO] Force refresh session…
+2026-04-20 01:30:44,828 [INFO] Force refresh session…
+2026-04-20 01:32:04,343 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:32:04,347 [INFO] ============================================================
+2026-04-20 01:32:04,347 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:32:04,348 [INFO]   Room: R101  Camera: 0
+2026-04-20 01:32:04,348 [INFO]   Server: http://localhost
+2026-04-20 01:32:04,348 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:32:04,348 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:32:04,348 [INFO] ============================================================
+2026-04-20 01:32:04,348 [INFO] Authenticating with server…
+2026-04-20 01:32:08,411 [WARNING]   Auth: connection_error
+2026-04-20 01:32:08,411 [WARNING]   Check: API key correct? MAC registered in admin panel?
+2026-04-20 01:32:08,906 [INFO] USB camera 0 opened ✓ (640x480)
+2026-04-20 01:33:50,578 [INFO] Client stopped.
+2026-04-20 01:35:45,395 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:35:45,398 [INFO] ============================================================
+2026-04-20 01:35:45,398 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:35:45,398 [INFO]   Room: R101  Camera: 0
+2026-04-20 01:35:45,398 [INFO]   Server: http://localhost
+2026-04-20 01:35:45,398 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:35:45,399 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:35:45,399 [INFO] ============================================================
+2026-04-20 01:35:45,399 [INFO] Authenticating with server…
+2026-04-20 01:35:49,480 [WARNING]   Auth: connection_error
+2026-04-20 01:35:49,481 [WARNING]   Check: API key correct? MAC registered in admin panel?
+2026-04-20 01:35:49,808 [INFO] USB camera 0 opened ✓ (640x480)
+2026-04-20 01:37:39,444 [INFO] Client stopped.
+2026-04-20 01:37:44,396 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:37:44,400 [INFO] ============================================================
+2026-04-20 01:37:44,400 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:37:44,400 [INFO]   Room: R101  Camera: 0
+2026-04-20 01:37:44,401 [INFO]   Server: http://localhost:8080
+2026-04-20 01:37:44,401 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:37:44,401 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:37:44,401 [INFO] ============================================================
+2026-04-20 01:37:44,401 [INFO] Authenticating with server…
+2026-04-20 01:37:44,447 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:37:44,776 [INFO] USB camera 0 opened ✓ (640x480)
+2026-04-20 01:37:44,809 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:37:44,810 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:37:44,810 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:37:44,810 [INFO]           5 students  |  5 pending
+2026-04-20 01:37:44,813 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:37:44,814 [INFO]   Loaded 4 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 01:39:11,331 [INFO] Client stopped.
+2026-04-20 01:40:54,565 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:40:54,568 [INFO] ============================================================
+2026-04-20 01:40:54,569 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:40:54,569 [INFO]   Room: R101  Camera: 1
+2026-04-20 01:40:54,569 [INFO]   Server: http://localhost:8080
+2026-04-20 01:40:54,569 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:40:54,569 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:40:54,570 [INFO] ============================================================
+2026-04-20 01:40:54,570 [INFO] Authenticating with server…
+2026-04-20 01:40:54,621 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:41:07,396 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 01:41:07,418 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:41:07,418 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:41:07,419 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:41:07,419 [INFO]           5 students  |  5 pending
+2026-04-20 01:41:07,420 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:41:07,421 [INFO]   Loaded 4 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 01:41:27,589 [INFO] Client stopped.
+2026-04-20 01:44:08,218 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:44:08,221 [INFO] ============================================================
+2026-04-20 01:44:08,221 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:44:08,221 [INFO]   Room: R101  Camera: 1
+2026-04-20 01:44:08,222 [INFO]   Server: http://localhost:8080
+2026-04-20 01:44:08,222 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:44:08,222 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:44:08,222 [INFO] ============================================================
+2026-04-20 01:44:08,222 [INFO] Authenticating with server…
+2026-04-20 01:44:08,238 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:44:20,540 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 01:44:20,606 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:44:20,606 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:44:20,607 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:44:20,607 [INFO]           5 students  |  5 pending
+2026-04-20 01:44:20,608 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:44:20,609 [INFO]   Loaded 4 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 01:44:56,391 [INFO] Client stopped.
+2026-04-20 01:47:20,045 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:47:20,048 [INFO] ============================================================
+2026-04-20 01:47:20,049 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:47:20,049 [INFO]   Room: R101  Camera: 1
+2026-04-20 01:47:20,049 [INFO]   Server: http://localhost:8080
+2026-04-20 01:47:20,049 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:47:20,049 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:47:20,049 [INFO] ============================================================
+2026-04-20 01:47:20,050 [INFO] Authenticating with server…
+2026-04-20 01:47:20,084 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:47:33,431 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 01:47:33,471 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:47:33,471 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:47:33,471 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:47:33,471 [INFO]           5 students  |  5 pending
+2026-04-20 01:47:33,473 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:47:33,473 [INFO]   Loaded 4 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 01:47:48,630 [INFO] Client stopped.
+2026-04-20 01:50:05,577 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:50:05,580 [INFO] ============================================================
+2026-04-20 01:50:05,580 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:50:05,581 [INFO]   Room: R101  Camera: 1
+2026-04-20 01:50:05,581 [INFO]   Server: http://localhost:8080
+2026-04-20 01:50:05,581 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:50:05,581 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:50:05,581 [INFO] ============================================================
+2026-04-20 01:50:05,581 [INFO] Authenticating with server…
+2026-04-20 01:50:05,615 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:50:17,919 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 01:50:17,933 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:50:17,934 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:50:17,934 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:50:17,934 [INFO]           5 students  |  5 pending
+2026-04-20 01:50:17,935 [WARNING]   [skip] Sharduli Kadam — no encoding
+2026-04-20 01:50:17,935 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:50:17,935 [WARNING]   [skip] Siddhi Patil — no encoding
+2026-04-20 01:50:17,936 [INFO]   Loaded 2 encodings | Skipped 3 | Pre-marked 0
+2026-04-20 01:50:25,299 [INFO]   → Marking Pratik Gaikwad (75.1%)…
+2026-04-20 01:50:25,335 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 01:51:24,903 [INFO] Client stopped.
+2026-04-20 01:54:24,035 [INFO] Face engine: face_recognition dlib/CNN
+2026-04-20 01:54:24,038 [INFO] ============================================================
+2026-04-20 01:54:24,038 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:54:24,038 [INFO]   Room: R101  Camera: 1
+2026-04-20 01:54:24,039 [INFO]   Server: http://localhost:8080
+2026-04-20 01:54:24,039 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:54:24,039 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:54:24,039 [INFO] ============================================================
+2026-04-20 01:54:24,039 [INFO] Authenticating with server…
+2026-04-20 01:54:24,080 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:54:36,423 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 01:54:36,487 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:54:36,488 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:54:36,488 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:54:36,488 [INFO]           5 students  |  4 pending
+2026-04-20 01:54:36,488 [WARNING]   [skip] Sharduli Kadam — no encoding
+2026-04-20 01:54:36,489 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:54:36,489 [WARNING]   [skip] Siddhi Patil — no encoding
+2026-04-20 01:54:36,490 [INFO]   Loaded 1 encodings | Skipped 3 | Pre-marked 1
+2026-04-20 01:55:00,427 [INFO] Client stopped.
+2026-04-20 01:55:17,760 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 01:55:17,763 [INFO] ============================================================
+2026-04-20 01:55:17,763 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 01:55:17,763 [INFO]   Room: R101  Camera: 1
+2026-04-20 01:55:17,763 [INFO]   Server: http://localhost:8080
+2026-04-20 01:55:17,763 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 01:55:17,763 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 01:55:17,764 [INFO] ============================================================
+2026-04-20 01:55:17,764 [INFO] Authenticating with server…
+2026-04-20 01:55:17,793 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 01:55:35,776 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 01:55:35,809 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 01:55:35,809 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 01:55:35,810 [INFO]           00:00:00 → 23:59:59
+2026-04-20 01:55:35,810 [INFO]           5 students  |  4 pending
+2026-04-20 01:55:35,810 [WARNING]   [skip] Sharduli Kadam — no encoding
+2026-04-20 01:55:35,810 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 01:55:35,810 [WARNING]   [skip] Siddhi Patil — no encoding
+2026-04-20 01:55:35,811 [INFO]   Loaded 1 encodings | Skipped 3 | Pre-marked 1
+2026-04-20 01:58:34,920 [INFO] Client stopped.
+2026-04-20 02:00:05,002 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 02:00:05,006 [INFO] ============================================================
+2026-04-20 02:00:05,006 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 02:00:05,006 [INFO]   Room: R101  Camera: 1
+2026-04-20 02:00:05,006 [INFO]   Server: http://localhost:8080
+2026-04-20 02:00:05,006 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 02:00:05,006 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 02:00:05,006 [INFO] ============================================================
+2026-04-20 02:00:05,006 [INFO] Authenticating with server…
+2026-04-20 02:00:05,057 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 02:00:17,413 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 02:00:17,446 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 02:00:17,447 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 02:00:17,447 [INFO]           00:00:00 → 23:59:59
+2026-04-20 02:00:17,447 [INFO]           5 students  |  4 pending
+2026-04-20 02:00:17,448 [WARNING]   [skip] Sharduli Kadam — no encoding
+2026-04-20 02:00:17,448 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 02:00:17,448 [WARNING]   [skip] Siddhi Patil — no encoding
+2026-04-20 02:00:17,449 [INFO]   Loaded 1 encodings | Skipped 3 | Pre-marked 1
+2026-04-20 02:01:01,391 [INFO] Client stopped.
+2026-04-20 02:01:09,479 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 02:01:09,483 [INFO] ============================================================
+2026-04-20 02:01:09,483 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 02:01:09,483 [INFO]   Room: R101  Camera: 1
+2026-04-20 02:01:09,483 [INFO]   Server: http://localhost:8080
+2026-04-20 02:01:09,484 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 02:01:09,484 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 02:01:09,484 [INFO] ============================================================
+2026-04-20 02:01:09,484 [INFO] Authenticating with server…
+2026-04-20 02:01:09,507 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 02:01:21,876 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 02:01:21,901 [INFO] [SESSION] CS501 — Data Structures
+2026-04-20 02:01:21,901 [INFO]           Class:CS-A  Teacher:John Smith
+2026-04-20 02:01:21,901 [INFO]           00:00:00 → 23:59:59
+2026-04-20 02:01:21,902 [INFO]           5 students  |  5 pending
+2026-04-20 02:01:21,902 [WARNING]   [skip] Sharduli Kadam — no encoding
+2026-04-20 02:01:21,902 [WARNING]   [skip] Shrutika Patil — no encoding
+2026-04-20 02:01:21,903 [WARNING]   [skip] Siddhi Patil — no encoding
+2026-04-20 02:01:21,903 [INFO]   Loaded 2 encodings | Skipped 3 | Pre-marked 0
+2026-04-20 02:01:26,821 [INFO]   → Marking Pratik Gaikwad (72.0%)…
+2026-04-20 02:01:26,855 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 02:02:20,886 [INFO] Client stopped.
+2026-04-20 08:15:57,025 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 08:15:57,029 [INFO] ============================================================
+2026-04-20 08:15:57,029 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 08:15:57,030 [INFO]   Room: R101  Camera: 1
+2026-04-20 08:15:57,030 [INFO]   Server: http://localhost:8080
+2026-04-20 08:15:57,030 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 08:15:57,030 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 08:15:57,030 [INFO] ============================================================
+2026-04-20 08:15:57,030 [INFO] Authenticating with server…
+2026-04-20 08:15:57,078 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 08:16:10,538 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 08:16:10,586 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 08:16:10,586 [INFO]           Class:Computer Science - Div A  Teacher:Dr. Rajesh Sharma
+2026-04-20 08:16:10,586 [INFO]           08:00:00 → 14:00:00
+2026-04-20 08:16:10,586 [INFO]           1 students  |  1 pending
+2026-04-20 08:16:10,587 [WARNING]   [skip] Pratik Gaikwad — no encoding
+2026-04-20 08:16:10,587 [INFO]   Loaded 0 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 08:16:26,809 [INFO] Client stopped.
+2026-04-20 11:31:58,458 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 11:31:58,463 [INFO] ============================================================
+2026-04-20 11:31:58,464 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 11:31:58,464 [INFO]   Room: R101  Camera: 1
+2026-04-20 11:31:58,465 [INFO]   Server: http://localhost:8080
+2026-04-20 11:31:58,466 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 11:31:58,466 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 11:31:58,466 [INFO] ============================================================
+2026-04-20 11:31:58,467 [INFO] Authenticating with server…
+2026-04-20 11:31:58,519 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 11:32:30,829 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 11:32:30,879 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 11:32:30,879 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 11:32:30,880 [INFO]           08:00:00 → 14:00:00
+2026-04-20 11:32:30,880 [INFO]           3 students  |  3 pending
+2026-04-20 11:32:30,907 [INFO]   Loaded 3 encodings | Skipped 0 | Pre-marked 0
+2026-04-20 11:33:25,579 [INFO] Client stopped.
+2026-04-20 11:37:19,244 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 11:37:19,255 [INFO] ============================================================
+2026-04-20 11:37:19,256 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 11:37:19,257 [INFO]   Room: R101  Camera: 1
+2026-04-20 11:37:19,257 [INFO]   Server: http://localhost:8080
+2026-04-20 11:37:19,258 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 11:37:19,258 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 11:37:19,259 [INFO] ============================================================
+2026-04-20 11:37:19,260 [INFO] Authenticating with server…
+2026-04-20 11:37:19,324 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 11:41:05,387 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 11:41:05,430 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 11:41:05,431 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 11:41:05,432 [INFO]           08:00:00 → 14:00:00
+2026-04-20 11:41:05,434 [INFO]           3 students  |  3 pending
+2026-04-20 11:41:05,436 [WARNING]   [skip] Pratik Gaikwad — no encoding
+2026-04-20 11:41:05,437 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 11:41:05,438 [INFO]   Loaded 1 encodings | Skipped 2 | Pre-marked 0
+2026-04-20 11:41:26,712 [INFO] Client stopped.
+2026-04-20 11:42:28,955 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 11:42:28,958 [INFO] ============================================================
+2026-04-20 11:42:28,958 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 11:42:28,958 [INFO]   Room: R101  Camera: 1
+2026-04-20 11:42:28,958 [INFO]   Server: http://localhost:8080
+2026-04-20 11:42:28,959 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 11:42:28,959 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 11:42:28,959 [INFO] ============================================================
+2026-04-20 11:42:28,959 [INFO] Authenticating with server…
+2026-04-20 11:42:28,987 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 11:42:42,070 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 11:42:42,137 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 11:42:42,137 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 11:42:42,138 [INFO]           08:00:00 → 14:00:00
+2026-04-20 11:42:42,138 [INFO]           3 students  |  3 pending
+2026-04-20 11:42:42,139 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 11:42:42,140 [INFO]   Loaded 2 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 11:43:09,694 [INFO]   → Marking Pratik Gaikwad (72.4%)…
+2026-04-20 11:43:09,722 [WARNING]   ✗ Pratik Gaikwad: Expecting value: line 1 column 1 (char 0)
+2026-04-20 11:43:40,562 [WARNING] Camera failing — reopening…
+2026-04-20 11:56:54,362 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 11:56:56,096 [WARNING] Camera failing — reopening…
+2026-04-20 11:56:58,477 [ERROR] Could not reopen camera. Exiting.
+2026-04-20 11:56:58,508 [INFO] Client stopped.
+2026-04-20 12:02:54,646 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:02:54,649 [INFO] ============================================================
+2026-04-20 12:02:54,649 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:02:54,649 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:02:54,650 [INFO]   Server: http://localhost:8080
+2026-04-20 12:02:54,650 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:02:54,650 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:02:54,650 [INFO] ============================================================
+2026-04-20 12:02:54,650 [INFO] Authenticating with server…
+2026-04-20 12:02:54,703 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:03:07,853 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:03:07,883 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:03:07,883 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:03:07,884 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:03:07,884 [INFO]           3 students  |  3 pending
+2026-04-20 12:03:07,884 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:03:07,885 [INFO]   Loaded 2 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 12:03:39,302 [INFO] Client stopped.
+2026-04-20 12:06:42,111 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:06:42,113 [INFO] ============================================================
+2026-04-20 12:06:42,113 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:06:42,113 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:06:42,114 [INFO]   Server: http://localhost:8080
+2026-04-20 12:06:42,114 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:06:42,114 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:06:42,114 [INFO] ============================================================
+2026-04-20 12:06:42,114 [INFO] Authenticating with server…
+2026-04-20 12:06:42,169 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:06:55,235 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:06:55,254 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:06:55,254 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:06:55,255 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:06:55,255 [INFO]           3 students  |  3 pending
+2026-04-20 12:06:55,257 [INFO]   Loaded 3 encodings | Skipped 0 | Pre-marked 0
+2026-04-20 12:08:29,108 [INFO] Client stopped.
+2026-04-20 12:10:22,872 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:10:22,874 [INFO] ============================================================
+2026-04-20 12:10:22,875 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:10:22,875 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:10:22,875 [INFO]   Server: http://localhost:8080
+2026-04-20 12:10:22,875 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:10:22,875 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:10:22,876 [INFO] ============================================================
+2026-04-20 12:10:22,876 [INFO] Authenticating with server…
+2026-04-20 12:10:22,943 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:10:35,865 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:10:35,918 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:10:35,919 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:10:35,919 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:10:35,919 [INFO]           4 students  |  4 pending
+2026-04-20 12:10:35,921 [INFO]   Loaded 4 encodings | Skipped 0 | Pre-marked 0
+2026-04-20 12:11:26,812 [INFO] Client stopped.
+2026-04-20 12:13:31,956 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:13:31,958 [INFO] ============================================================
+2026-04-20 12:13:31,958 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:13:31,958 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:13:31,959 [INFO]   Server: http://localhost:8080
+2026-04-20 12:13:31,959 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:13:31,959 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:13:31,959 [INFO] ============================================================
+2026-04-20 12:13:31,959 [INFO] Authenticating with server…
+2026-04-20 12:13:31,981 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:13:44,879 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:13:44,928 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:13:44,928 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:13:44,928 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:13:44,928 [INFO]           4 students  |  4 pending
+2026-04-20 12:13:44,930 [INFO]   Loaded 4 encodings | Skipped 0 | Pre-marked 0
+2026-04-20 12:14:20,964 [INFO] Client stopped.
+2026-04-20 12:14:41,817 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:14:41,820 [INFO] ============================================================
+2026-04-20 12:14:41,820 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:14:41,820 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:14:41,821 [INFO]   Server: http://localhost:8080
+2026-04-20 12:14:41,821 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:14:41,821 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:14:41,821 [INFO] ============================================================
+2026-04-20 12:14:41,821 [INFO] Authenticating with server…
+2026-04-20 12:14:41,867 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:14:54,976 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:14:55,016 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:14:55,017 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:14:55,017 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:14:55,017 [INFO]           4 students  |  4 pending
+2026-04-20 12:14:55,018 [WARNING]   [skip] Pratik Gaikwad — no encoding
+2026-04-20 12:14:55,018 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:14:55,019 [WARNING]   [skip] Vaishanavi patil — no encoding
+2026-04-20 12:14:55,019 [INFO]   Loaded 1 encodings | Skipped 3 | Pre-marked 0
+2026-04-20 12:15:27,688 [INFO] Client stopped.
+2026-04-20 12:19:32,664 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:19:32,667 [INFO] ============================================================
+2026-04-20 12:19:32,667 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:19:32,667 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:19:32,668 [INFO]   Server: http://localhost:8080
+2026-04-20 12:19:32,668 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:19:32,668 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:19:32,668 [INFO] ============================================================
+2026-04-20 12:19:32,668 [INFO] Authenticating with server…
+2026-04-20 12:19:32,736 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:19:45,387 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:19:45,437 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:19:45,438 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:19:45,438 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:19:45,438 [INFO]           5 students  |  5 pending
+2026-04-20 12:19:45,439 [WARNING]   [skip] Pratik Gaikwad — no encoding
+2026-04-20 12:19:45,440 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:19:45,440 [WARNING]   [skip] Vaishanavi patil — no encoding
+2026-04-20 12:19:45,440 [INFO]   Loaded 2 encodings | Skipped 3 | Pre-marked 0
+2026-04-20 12:20:07,334 [INFO] Client stopped.
+2026-04-20 12:25:55,311 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:25:55,313 [INFO] ============================================================
+2026-04-20 12:25:55,314 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:25:55,314 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:25:55,314 [INFO]   Server: http://localhost:8080
+2026-04-20 12:25:55,314 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:25:55,314 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:25:55,314 [INFO] ============================================================
+2026-04-20 12:25:55,314 [INFO] Authenticating with server…
+2026-04-20 12:25:55,358 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:26:08,098 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:26:08,138 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:26:08,138 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:26:08,139 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:26:08,139 [INFO]           5 students  |  5 pending
+2026-04-20 12:26:08,140 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:26:08,140 [WARNING]   [skip] Vaishanavi patil — no encoding
+2026-04-20 12:26:08,140 [INFO]   Loaded 3 encodings | Skipped 2 | Pre-marked 0
+2026-04-20 12:26:32,328 [INFO]   → Marking Pratik Gaikwad (71.7%)…
+2026-04-20 12:26:32,361 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:27:28,500 [INFO] Client stopped.
+2026-04-20 12:28:50,631 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:28:50,634 [INFO] ============================================================
+2026-04-20 12:28:50,634 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:28:50,634 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:28:50,635 [INFO]   Server: http://localhost:8080
+2026-04-20 12:28:50,635 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:28:50,635 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:28:50,635 [INFO] ============================================================
+2026-04-20 12:28:50,635 [INFO] Authenticating with server…
+2026-04-20 12:28:50,674 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:29:03,166 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:29:03,206 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:29:03,207 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:29:03,207 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:29:03,207 [INFO]           5 students  |  5 pending
+2026-04-20 12:29:03,207 [WARNING]   [skip] ashitosh — no encoding
+2026-04-20 12:29:03,208 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:29:03,208 [WARNING]   [skip] Vaishanavi patil — no encoding
+2026-04-20 12:29:03,208 [INFO]   Loaded 2 encodings | Skipped 3 | Pre-marked 0
+2026-04-20 12:29:40,448 [INFO] Client stopped.
+2026-04-20 12:30:28,057 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:30:28,060 [INFO] ============================================================
+2026-04-20 12:30:28,061 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:30:28,061 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:30:28,061 [INFO]   Server: http://localhost:8080
+2026-04-20 12:30:28,061 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:30:28,061 [INFO]   Min confidence: 70.0%  Headless: False
+2026-04-20 12:30:28,062 [INFO] ============================================================
+2026-04-20 12:30:28,062 [INFO] Authenticating with server…
+2026-04-20 12:30:28,107 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:30:40,703 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:30:40,743 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:30:40,744 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:30:40,744 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:30:40,744 [INFO]           5 students  |  5 pending
+2026-04-20 12:30:40,744 [WARNING]   [skip] ashitosh — no encoding
+2026-04-20 12:30:40,746 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:30:40,746 [INFO]   Loaded 3 encodings | Skipped 2 | Pre-marked 0
+2026-04-20 12:32:43,226 [INFO]   → Marking Pratik Gaikwad (71.4%)…
+2026-04-20 12:32:43,280 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:33:13,255 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:33:13,259 [INFO] ============================================================
+2026-04-20 12:33:13,259 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:33:13,259 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:33:13,259 [INFO]   Server: http://localhost:8080
+2026-04-20 12:33:13,259 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:33:13,260 [INFO]   Min confidence: 60.0%  Headless: False
+2026-04-20 12:33:13,260 [INFO] ============================================================
+2026-04-20 12:33:13,260 [INFO] Authenticating with server…
+2026-04-20 12:33:13,312 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:33:26,131 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:33:26,176 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:33:26,176 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:33:26,176 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:33:26,177 [INFO]           5 students  |  4 pending
+2026-04-20 12:33:26,177 [WARNING]   [skip] ashitosh — no encoding
+2026-04-20 12:33:26,178 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:33:26,178 [INFO]   Loaded 2 encodings | Skipped 2 | Pre-marked 1
+2026-04-20 12:33:38,299 [INFO]   → Marking Vaishanavi patil (65.3%)…
+2026-04-20 12:33:38,333 [INFO]   ✓ Vaishanavi patil → LATE
+2026-04-20 12:34:38,805 [INFO] Client stopped.
+2026-04-20 12:36:02,572 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:36:02,575 [INFO] ============================================================
+2026-04-20 12:36:02,575 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:36:02,575 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:36:02,575 [INFO]   Server: http://localhost:8080
+2026-04-20 12:36:02,576 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:36:02,576 [INFO]   Min confidence: 58.0%  Headless: False
+2026-04-20 12:36:02,576 [INFO] ============================================================
+2026-04-20 12:36:02,576 [INFO] Authenticating with server…
+2026-04-20 12:36:02,627 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:36:15,210 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:36:15,227 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:36:15,227 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:36:15,228 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:36:15,228 [INFO]           5 students  |  5 pending
+2026-04-20 12:36:15,228 [WARNING]   [skip] ashitosh — no encoding
+2026-04-20 12:36:15,229 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:36:15,229 [INFO]   Loaded 3 encodings | Skipped 2 | Pre-marked 0
+2026-04-20 12:36:21,581 [INFO]   → Marking Vaishanavi patil (66.0%)…
+2026-04-20 12:36:21,643 [INFO]   ✓ Vaishanavi patil → LATE
+2026-04-20 12:36:46,180 [INFO]   → Marking Pratik Gaikwad (69.7%)…
+2026-04-20 12:36:46,233 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:37:25,281 [INFO] Client stopped.
+2026-04-20 12:39:08,314 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:39:08,317 [INFO] ============================================================
+2026-04-20 12:39:08,317 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:39:08,317 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:39:08,317 [INFO]   Server: http://localhost:8080
+2026-04-20 12:39:08,318 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:39:08,318 [INFO]   Min confidence: 58.0%  Headless: False
+2026-04-20 12:39:08,318 [INFO] ============================================================
+2026-04-20 12:39:08,318 [INFO] Authenticating with server…
+2026-04-20 12:39:08,379 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:39:20,902 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:39:20,936 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:39:20,937 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:39:20,937 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:39:20,937 [INFO]           5 students  |  5 pending
+2026-04-20 12:39:20,937 [WARNING]   [skip] ashitosh — no encoding
+2026-04-20 12:39:20,938 [WARNING]   [skip] sidhhi patil — no encoding
+2026-04-20 12:39:20,938 [INFO]   Loaded 3 encodings | Skipped 2 | Pre-marked 0
+2026-04-20 12:40:07,240 [INFO]   → Marking Pratik Gaikwad (70.8%)…
+2026-04-20 12:40:07,269 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:40:11,687 [INFO]   → Marking Vaishanavi patil (63.2%)…
+2026-04-20 12:40:11,739 [INFO]   ✓ Vaishanavi patil → LATE
+2026-04-20 12:44:27,557 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:44:27,560 [INFO] ============================================================
+2026-04-20 12:44:27,561 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:44:27,561 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:44:27,561 [INFO]   Server: http://localhost:8080
+2026-04-20 12:44:27,561 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:44:27,561 [INFO]   Min confidence: 50.0%  Headless: False
+2026-04-20 12:44:27,561 [INFO] ============================================================
+2026-04-20 12:44:27,562 [INFO] Authenticating with server…
+2026-04-20 12:44:27,614 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:44:40,208 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:44:40,273 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:44:40,274 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:44:40,274 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:44:40,274 [INFO]           5 students  |  5 pending
+2026-04-20 12:44:40,274 [WARNING]   [skip] ashitosh — no encoding
+2026-04-20 12:44:40,275 [INFO]   Loaded 4 encodings | Skipped 1 | Pre-marked 0
+2026-04-20 12:44:46,783 [INFO]   → Marking shrutika (51.9%)…
+2026-04-20 12:44:46,814 [INFO]   ✓ shrutika → LATE
+2026-04-20 12:44:53,221 [INFO]   → Marking sidhhi patil (52.8%)…
+2026-04-20 12:44:53,274 [INFO]   ✓ sidhhi patil → LATE
+2026-04-20 12:45:07,286 [INFO]   → Marking Vaishanavi patil (59.6%)…
+2026-04-20 12:45:07,328 [INFO]   ✓ Vaishanavi patil → LATE
+2026-04-20 12:45:28,731 [INFO]   → Marking Pratik Gaikwad (62.7%)…
+2026-04-20 12:45:28,817 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:45:52,582 [INFO] Client stopped.
+2026-04-20 12:47:49,023 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:47:49,026 [INFO] ============================================================
+2026-04-20 12:47:49,026 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:47:49,026 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:47:49,027 [INFO]   Server: http://localhost:8080
+2026-04-20 12:47:49,027 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:47:49,027 [INFO]   Min confidence: 50.0%  Headless: False
+2026-04-20 12:47:49,027 [INFO] ============================================================
+2026-04-20 12:47:49,027 [INFO] Authenticating with server…
+2026-04-20 12:47:49,086 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:48:01,798 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:48:01,816 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:48:01,816 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:48:01,817 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:48:01,817 [INFO]           5 students  |  1 pending
+2026-04-20 12:48:01,817 [INFO]   Loaded 1 encodings | Skipped 0 | Pre-marked 4
+2026-04-20 12:48:07,099 [INFO]   → Marking ashitosh (55.7%)…
+2026-04-20 12:48:07,160 [INFO]   ✓ ashitosh → LATE
+2026-04-20 12:48:35,213 [INFO] Client stopped.
+2026-04-20 12:48:52,890 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:48:52,892 [INFO] ============================================================
+2026-04-20 12:48:52,892 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:48:52,892 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:48:52,892 [INFO]   Server: http://localhost:8080
+2026-04-20 12:48:52,893 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:48:52,893 [INFO]   Min confidence: 50.0%  Headless: False
+2026-04-20 12:48:52,893 [INFO] ============================================================
+2026-04-20 12:48:52,893 [INFO] Authenticating with server…
+2026-04-20 12:48:52,927 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:49:05,503 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:49:05,533 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:49:05,533 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:49:05,533 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:49:05,534 [INFO]           5 students  |  5 pending
+2026-04-20 12:49:05,535 [INFO]   Loaded 5 encodings | Skipped 0 | Pre-marked 0
+2026-04-20 12:49:15,618 [INFO]   → Marking ashitosh (58.1%)…
+2026-04-20 12:49:15,676 [INFO]   ✓ ashitosh → LATE
+2026-04-20 12:49:15,677 [INFO]   → Marking Vaishanavi patil (62.3%)…
+2026-04-20 12:49:15,710 [INFO]   ✓ Vaishanavi patil → LATE
+2026-04-20 12:49:23,308 [INFO]   → Marking sidhhi patil (51.4%)…
+2026-04-20 12:49:23,355 [INFO]   ✓ sidhhi patil → LATE
+2026-04-20 12:49:30,367 [INFO]   → Marking shrutika (51.0%)…
+2026-04-20 12:49:30,426 [INFO]   ✓ shrutika → LATE
+2026-04-20 12:49:47,600 [INFO]   → Marking Pratik Gaikwad (66.2%)…
+2026-04-20 12:49:47,682 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:50:24,305 [INFO] Client stopped.
+2026-04-20 12:54:58,554 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:54:58,557 [INFO] ============================================================
+2026-04-20 12:54:58,557 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:54:58,557 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:54:58,558 [INFO]   Server: http://localhost:8080
+2026-04-20 12:54:58,558 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:54:58,558 [INFO]   Min confidence: 50.0%  Headless: False
+2026-04-20 12:54:58,558 [INFO] ============================================================
+2026-04-20 12:54:58,558 [INFO] Authenticating with server…
+2026-04-20 12:54:58,591 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:55:11,110 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:55:11,145 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:55:11,145 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:55:11,145 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:55:11,145 [INFO]           6 students  |  6 pending
+2026-04-20 12:55:11,147 [INFO]   Loaded 6 encodings | Skipped 0 | Pre-marked 0
+2026-04-20 12:55:14,574 [INFO]   → Marking PATIL SIR (54.7%)…
+2026-04-20 12:55:14,616 [INFO]   ✓ PATIL SIR → LATE
+2026-04-20 12:55:43,031 [INFO]   → Marking Vaishanavi patil (63.6%)…
+2026-04-20 12:55:43,099 [INFO]   ✓ Vaishanavi patil → LATE
+2026-04-20 12:55:58,992 [INFO]   → Marking ashitosh (55.5%)…
+2026-04-20 12:55:59,040 [INFO]   ✓ ashitosh → LATE
+2026-04-20 12:56:09,916 [INFO]   → Marking Pratik Gaikwad (70.0%)…
+2026-04-20 12:56:09,955 [INFO]   ✓ Pratik Gaikwad → LATE
+2026-04-20 12:56:33,136 [INFO] Client stopped.
+2026-04-20 12:57:09,918 [INFO] Face engine: face_recognition dlib/HOG
+2026-04-20 12:57:09,922 [INFO] ============================================================
+2026-04-20 12:57:09,922 [INFO]   Smart Attendance System  — Raspberry Pi  v2
+2026-04-20 12:57:09,922 [INFO]   Room: R101  Camera: 1
+2026-04-20 12:57:09,922 [INFO]   Server: http://localhost:8080
+2026-04-20 12:57:09,922 [INFO]   MAC: B3:37:00:D7:DF:EB
+2026-04-20 12:57:09,922 [INFO]   Min confidence: 50.0%  Headless: False
+2026-04-20 12:57:09,922 [INFO] ============================================================
+2026-04-20 12:57:09,923 [INFO] Authenticating with server…
+2026-04-20 12:57:09,962 [INFO]   ✓ RPI-101 authenticated
+2026-04-20 12:57:22,591 [INFO] USB camera 1 opened ✓ (640x480)
+2026-04-20 12:57:22,632 [INFO] [SESSION] CS301 — Data Structures & Algorithms
+2026-04-20 12:57:22,633 [INFO]           Class:Computer Science - Div A  Teacher:Mr. S.A. Patil
+2026-04-20 12:57:22,633 [INFO]           08:00:00 → 14:00:00
+2026-04-20 12:57:22,633 [INFO]           6 students  |  2 pending
+2026-04-20 12:57:22,634 [INFO]   Loaded 2 encodings | Skipped 0 | Pre-marked 4
+2026-04-20 12:57:48,949 [INFO] Client stopped.

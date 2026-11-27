@@ -1,0 +1,56 @@
+
+  Photos dir   : D:\\XAMPP\\htdocs/uploads/student_photos
+  Encodings dir: D:\\XAMPP\\htdocs/uploads/face_encodings
+  Detector     : HOG (fast)
+  Backend      : face_recognition (dlib)
+
+============================================================
+  6 student(s)  |  15 photo(s)
+============================================================
+
+  [1] 1_CS2024001  (1 photo(s))
+       âœ“  1_CS2024001_1_front.jpg
+       â†’ Saved 1_CS2024001.npy  (1/1 used)
+       DB: âœ“ updated
+
+  [2] 2_12  (1 photo(s))
+       âœ“  2_12_1_front.jpg
+       â†’ Saved 2_12.npy  (1/1 used)
+       DB: âœ“ updated
+
+  [3] 3_13  (3 photo(s))
+       âœ“  3_13_1_front.jpg
+       âœ“  3_13_2_left.jpg
+       âœ“  3_13_3_right.jpg
+       â†’ Saved 3_13.npy  (3/3 used)
+       DB: âœ“ updated
+
+  [4] 4_14  (3 photo(s))
+       âœ“  4_14_1_front.jpg
+       âœ“  4_14_2_left.jpg
+       âœ“  4_14_3_right.jpg
+       â†’ Saved 4_14.npy  (3/3 used)
+       DB: âœ“ updated
+
+  [5] 5_15  (4 photo(s))
+       âœ“  5_15_1_front.jpg
+       âœ“  5_15_2_left.jpg
+       âœ“  5_15_3_left.jpg
+       âœ“  5_15_4_right.jpg
+       â†’ Saved 5_15.npy  (4/4 used)
+       DB: âœ“ updated
+
+  [6] 8_17  (3 photo(s))
+       âœ“  8_17_1_front.jpg
+       âœ“  8_17_2_left.jpg
+       âœ“  8_17_3_right.jpg
+       â†’ Saved 8_17.npy  (3/3 used)
+       DB: âœ“ updated
+
+============================================================
+  Encoded: 6 âœ“   Failed: 0 âœ—   Skipped: 0
+============================================================
+
+  Done! Now run:
+  python attendance_client.py --url http://localhost:8080 --key 9b8f8807ea2dbb339f5b21bcd2202fcc0e0a35959f6bf5701ae3709cf528424b
+
